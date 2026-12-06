@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Export to PDF",
     "Export to Markdown" : "Export to Markdown",
     "Export to Text" : "Export to Text",
+    "Export to KityMinder (.km)" : "Export to KityMinder (.km)",
     "Edit" : "Edit"
 },
 "nplurals=2; plural=(n != 1);");
