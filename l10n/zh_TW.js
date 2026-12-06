@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "匯出為 PDF",
     "Export to Markdown" : "匯出為 Markdown",
     "Export to Text" : "匯出為文字",
+    "Export to KityMinder (.km)" : "匯出為 KityMinder (.km)",
     "Edit" : "編輯"
 },
 "nplurals=1; plural=0;");
