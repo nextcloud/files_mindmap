@@ -18,8 +18,10 @@ All notable changes to this project will be documented in this file.
 - fix(editor): place node text in Firefox where Chrome places it [#464](https://github.com/nextcloud/files_mindmap/pull/464)
 
 ### Other
-- fix(deps): fix npm audit [#469](https://github.com/nextcloud/files_mindmap/pull/469)
+- fix(deps): fix npm audit [#469](https://github.com/nextcloud/files_mindmap/pull/469), [#476](https://github.com/nextcloud/files_mindmap/pull/476), [#488](https://github.com/nextcloud/files_mindmap/pull/488), [#495](https://github.com/nextcloud/files_mindmap/pull/495), [#498](https://github.com/nextcloud/files_mindmap/pull/498), [#502](https://github.com/nextcloud/files_mindmap/pull/502), [#507](https://github.com/nextcloud/files_mindmap/pull/507), [#510](https://github.com/nextcloud/files_mindmap/pull/510)
 - fix(l10n): update translations from main [#473](https://github.com/nextcloud/files_mindmap/pull/473)
+- build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0 [#481](https://github.com/nextcloud/files_mindmap/pull/481)
+- build(deps): bump lodash and @microsoft/api-extractor [#479](https://github.com/nextcloud/files_mindmap/pull/479)
 
 ## 0.1.5
 
