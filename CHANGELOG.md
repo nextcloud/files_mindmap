@@ -22,6 +22,7 @@ All notable changes to this project will be documented in this file.
 - fix(l10n): update translations from main [#473](https://github.com/nextcloud/files_mindmap/pull/473)
 - build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0 [#481](https://github.com/nextcloud/files_mindmap/pull/481)
 - build(deps): bump lodash and @microsoft/api-extractor [#479](https://github.com/nextcloud/files_mindmap/pull/479)
+- fix(l10n): update translations from main [#512](https://github.com/nextcloud/files_mindmap/pull/512)
 
 ## 0.1.5
 
