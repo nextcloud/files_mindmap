@@ -1,7 +1,7 @@
 OC.L10N.register(
     "files_mindmap",
     {
-    "You cannot open a folder" : "Du hast keine Berechtigung zum Öffnen eines Ordners ",
+    "You cannot open a folder" : "Du kannst keinen Ordner öffnen",
     "This file is too big to be opened. Please download the file instead." : "Die Datei ist zu groß zum Öffnen. Bitte die Datei stattdessen herunterladen.",
     "Cannot read the file." : "Datei kann nicht gelesen werden.",
     "Invalid file path supplied." : "Ungültiger Dateipfad angegeben.",
