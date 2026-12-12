@@ -45,7 +45,6 @@ OC.L10N.register(
     "Export to PDF" : "Експортиране като PDF",
     "Export to Markdown" : "Експортиране като Markdown",
     "Export to Text" : "Експортиране като текст",
-    "Export to KityMinder (.km)" : "Експортиране като KityMinder (.km)",
-    "Edit" : "Редактиране"
+    "Export to KityMinder (.km)" : "Експортиране като KityMinder (.km)"
 },
 "nplurals=2; plural=(n != 1);");

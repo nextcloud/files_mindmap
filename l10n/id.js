@@ -32,6 +32,6 @@ OC.L10N.register(
     "Export to PDF" : "Ekspor ke PDF",
     "Export to Markdown" : "Ekspor ke Markdown",
     "Export to Text" : "Ekspor ke Teks",
-    "Edit" : "Edit"
+    "Edit" : "Sunting"
 },
 "nplurals=1; plural=0;");

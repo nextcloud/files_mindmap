@@ -5,6 +5,6 @@ OC.L10N.register(
     "Save" : "Späicheren",
     "Saving…" : "Späichert …",
     "Export" : "Exportéieren",
-    "Edit" : "Änneren"
+    "Edit" : "Beaarbechten"
 },
 "nplurals=2; plural=(n != 1);");

@@ -46,6 +46,6 @@ OC.L10N.register(
     "Export to Markdown" : "Eksportér til Markdown",
     "Export to Text" : "Eksportér til tekst",
     "Export to KityMinder (.km)" : "Eksportér til KityMinder (.km)",
-    "Edit" : "Redigér"
+    "Edit" : "Rediger"
 },
 "nplurals=2; plural=(n != 1);");
