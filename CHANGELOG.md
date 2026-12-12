@@ -5,6 +5,14 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 0.1.7
+
+### Other
+- fix(deps): fix npm audit [#522](https://github.com/nextcloud/files_mindmap/pull/522)
+- build(deps): bump @nextcloud/files from 4.1.1 to 4.2.0 [#519](https://github.com/nextcloud/files_mindmap/pull/519)
+- build(deps-dev): bump @nextcloud/eslint-config from 9.0.1 to 9.1.0 [#520](https://github.com/nextcloud/files_mindmap/pull/520)
+- fix(l10n): Update translations from Transifex, now synced to this branch by the Transifex bot [#524](https://github.com/nextcloud/files_mindmap/pull/524)
+
 ## 0.1.6
 
 ### Added
