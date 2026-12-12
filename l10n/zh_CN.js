@@ -15,6 +15,7 @@ OC.L10N.register(
     "File not found" : "文件未找到",
     "Save" : "保存",
     "Saving…" : "正在保存…",
-    "Export" : "导出"
+    "Export" : "导出",
+    "Edit" : "编辑"
 },
 "nplurals=1; plural=0;");

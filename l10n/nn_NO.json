@@ -43,6 +43,7 @@
     "Export to PDF" : "Eksporter til PDF",
     "Export to Markdown" : "Eksporter til markdown",
     "Export to Text" : "Eksporter til tekst",
-    "Export to KityMinder (.km)" : "Eksporter til KityMinder (.km)"
+    "Export to KityMinder (.km)" : "Eksporter til KityMinder (.km)",
+    "Edit" : "Rediger"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

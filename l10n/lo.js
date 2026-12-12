@@ -12,6 +12,7 @@ OC.L10N.register(
     "File not found" : "File not found",
     "Save" : "ບັນທຶກ",
     "Saving…" : "ກຳລັງບັນທຶກ…",
-    "Export" : "Export"
+    "Export" : "Export",
+    "Edit" : "ແກ້ໄຂ"
 },
 "nplurals=1; plural=0;");

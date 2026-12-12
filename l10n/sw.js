@@ -31,6 +31,7 @@ OC.L10N.register(
     "Export to SVG" : "Hamisha kwa SVG",
     "Export to PDF" : "Hamisha kwa PDF",
     "Export to Markdown" : "Hamisha kwa Markdown",
-    "Export to Text" : "Hamisha kwa maandishi"
+    "Export to Text" : "Hamisha kwa maandishi",
+    "Edit" : "Hariri"
 },
 "nplurals=2; plural=(n != 1);");

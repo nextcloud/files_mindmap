@@ -4,6 +4,7 @@ OC.L10N.register(
     "File not found" : "Ulac afaylu",
     "Save" : "Sekles",
     "Saving…" : "Asekles…",
-    "Export" : "Sifeḍ"
+    "Export" : "Sifeḍ",
+    "Edit" : "Ẓreg"
 },
 "nplurals=2; plural=(n != 1);");

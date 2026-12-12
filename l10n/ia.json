@@ -1,6 +1,7 @@
 { "translations": {
     "Save" : "Salveguardar",
     "Saving…" : "Salveguardante...",
-    "Export" : "Exportar"
+    "Export" : "Exportar",
+    "Edit" : "Modificar"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

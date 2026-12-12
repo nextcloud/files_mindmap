@@ -12,6 +12,7 @@ OC.L10N.register(
     "File not found" : "Fichièr pas trobat",
     "Save" : "Enregistrar",
     "Saving…" : "Enregistrament…",
-    "Export" : "Exportar"
+    "Export" : "Exportar",
+    "Edit" : "Modificar"
 },
 "nplurals=2; plural=(n > 1);");

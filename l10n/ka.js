@@ -13,6 +13,7 @@ OC.L10N.register(
     "File not found" : "File not found",
     "Save" : "Save",
     "Saving…" : "Saving…",
-    "Export" : "Export"
+    "Export" : "Export",
+    "Edit" : "Edit"
 },
 "nplurals=2; plural=(n!=1);");

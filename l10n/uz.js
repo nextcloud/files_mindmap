@@ -6,6 +6,7 @@ OC.L10N.register(
     "File not found" : "Fayl topilmadi",
     "Save" : "Saqlash",
     "Saving…" : "Saqlanmoqda...",
-    "Export" : "Eksport"
+    "Export" : "Eksport",
+    "Edit" : "Tahrirlash"
 },
 "nplurals=1; plural=0;");

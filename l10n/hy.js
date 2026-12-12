@@ -9,6 +9,7 @@ OC.L10N.register(
     "File path not supplied" : "Ֆայլի հասցեն տրամադրված չէ",
     "File not found" : "Նիշքը չգտնվեց",
     "Save" : "Պահպանել",
-    "Export" : "Արտահանում"
+    "Export" : "Արտահանում",
+    "Edit" : "մշակել"
 },
 "nplurals=2; plural=(n != 1);");

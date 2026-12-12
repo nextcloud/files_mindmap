@@ -10,6 +10,7 @@ OC.L10N.register(
     "File path not supplied" : "ไม่ได้ระบุเส้นทางของไฟล์",
     "File not found" : "ไม่พบไฟล์",
     "Save" : "บันทึก",
-    "Export" : "ส่งออก"
+    "Export" : "ส่งออก",
+    "Edit" : "แก้ไข"
 },
 "nplurals=1; plural=0;");

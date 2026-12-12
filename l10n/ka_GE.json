@@ -9,6 +9,7 @@
     "File not found" : "ფაილი ვერ იქნა ნაპოვნი",
     "Save" : "შენახვა",
     "Saving…" : "მიმდინარეობს დამახსოვრება...",
-    "Export" : "ექსპორტი"
+    "Export" : "ექსპორტი",
+    "Edit" : "შეცვლა"
 },"pluralForm" :"nplurals=2; plural=(n!=1);"
 }

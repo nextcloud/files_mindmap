@@ -42,6 +42,7 @@ OC.L10N.register(
     "Export to SVG" : "خروجی به SVG",
     "Export to PDF" : "خروجی به PDF",
     "Export to Markdown" : "خروجی به Markdown",
-    "Export to Text" : "خروجی به متن"
+    "Export to Text" : "خروجی به متن",
+    "Edit" : "ویرایش"
 },
 "nplurals=2; plural=(n > 1);");

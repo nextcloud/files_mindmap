@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Save" : "Salveguardar",
     "Saving…" : "Salveguardante...",
-    "Export" : "Exportar"
+    "Export" : "Exportar",
+    "Edit" : "Modificar"
 },
 "nplurals=2; plural=(n != 1);");

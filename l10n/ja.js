@@ -15,6 +15,7 @@ OC.L10N.register(
     "File not found" : "ファイルが見つかりません",
     "Save" : "保存する",
     "Saving…" : "保存中...",
-    "Export" : "エクスポート"
+    "Export" : "エクスポート",
+    "Edit" : "編集"
 },
 "nplurals=1; plural=0;");

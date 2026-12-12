@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "PDF olarak dışa aktar",
     "Export to Markdown" : "Markdown olarak dışa aktar",
     "Export to Text" : "Yazı olarak dışa aktar",
-    "Export to KityMinder (.km)" : "KityMinder (.km) olarak dışa aktar"
+    "Export to KityMinder (.km)" : "KityMinder (.km) olarak dışa aktar",
+    "Edit" : "Düzenle"
 },
 "nplurals=2; plural=(n > 1);");

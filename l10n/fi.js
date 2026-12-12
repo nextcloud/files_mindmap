@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Vie PDF-muotoon",
     "Export to Markdown" : "Vie Markdown-muotoon",
     "Export to Text" : "Vie tekstinä",
-    "Export to KityMinder (.km)" : "Vie KityMinder-muotoon (.km)"
+    "Export to KityMinder (.km)" : "Vie KityMinder-muotoon (.km)",
+    "Edit" : "Muokkaa"
 },
 "nplurals=2; plural=(n != 1);");

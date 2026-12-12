@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Eksportuoti į PDF",
     "Export to Markdown" : "Eksportuoti į Markdown",
     "Export to Text" : "Eksportuoti į „Tekstas“",
-    "Export to KityMinder (.km)" : "Eksportuoti į KityMinder (.km)"
+    "Export to KityMinder (.km)" : "Eksportuoti į KityMinder (.km)",
+    "Edit" : "Redaguoti"
 },
 "nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < 11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 : n % 1 != 0 ? 2: 3);");

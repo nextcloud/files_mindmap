@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Εξαγωγή σε PDF",
     "Export to Markdown" : "Εξαγωγή σε Markdown",
     "Export to Text" : "Εξαγωγή σε Κείμενο",
-    "Export to KityMinder (.km)" : "Εξαγωγή σε KityMinder (.km)"
+    "Export to KityMinder (.km)" : "Εξαγωγή σε KityMinder (.km)",
+    "Edit" : "Επεξεργασία"
 },
 "nplurals=2; plural=(n != 1);");

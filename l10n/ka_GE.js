@@ -11,6 +11,7 @@ OC.L10N.register(
     "File not found" : "ფაილი ვერ იქნა ნაპოვნი",
     "Save" : "შენახვა",
     "Saving…" : "მიმდინარეობს დამახსოვრება...",
-    "Export" : "ექსპორტი"
+    "Export" : "ექსპორტი",
+    "Edit" : "შეცვლა"
 },
 "nplurals=2; plural=(n!=1);");

@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Ekspordi pdf-failina",
     "Export to Markdown" : "Ekspordi Markdown-vormingus",
     "Export to Text" : "Ekspordi tekstifailina",
-    "Export to KityMinder (.km)" : "Ekspordi KityMinderi failina (.km)"
+    "Export to KityMinder (.km)" : "Ekspordi KityMinderi failina (.km)",
+    "Edit" : "Muuda"
 },
 "nplurals=2; plural=(n != 1);");

@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Exportálás PDF-ként",
     "Export to Markdown" : "Exportálás Markdownként",
     "Export to Text" : "Exportálás szövegként",
-    "Export to KityMinder (.km)" : "Exportálás KityMinder-fájlként (.km)"
+    "Export to KityMinder (.km)" : "Exportálás KityMinder-fájlként (.km)",
+    "Edit" : "Szerkesztés"
 },
 "nplurals=2; plural=(n != 1);");

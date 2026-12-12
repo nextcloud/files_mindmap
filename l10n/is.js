@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Flytja út sem PDF",
     "Export to Markdown" : "Flytja út sem Markdown",
     "Export to Text" : "Flytja út sem texta",
-    "Export to KityMinder (.km)" : "Flytja út sem KityMinder (.km)"
+    "Export to KityMinder (.km)" : "Flytja út sem KityMinder (.km)",
+    "Edit" : "Breyta"
 },
 "nplurals=2; plural=(n % 10 != 1 || n % 100 == 11);");

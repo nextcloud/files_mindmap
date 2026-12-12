@@ -11,6 +11,7 @@ OC.L10N.register(
     "File not found" : "S’u gjet kartelë",
     "Save" : "Ruaje",
     "Saving…" : "Duke u ruajtur...",
-    "Export" : "Eksport"
+    "Export" : "Eksport",
+    "Edit" : "Përpuno"
 },
 "nplurals=2; plural=(n != 1);");

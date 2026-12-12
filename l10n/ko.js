@@ -27,6 +27,7 @@ OC.L10N.register(
     "Export to SVG" : "SVG로 내보내기",
     "Export to PDF" : "PDF로 내보내기",
     "Export to Markdown" : "마크다운으로 내보내기",
-    "Export to Text" : "텍스트로 내보내기"
+    "Export to Text" : "텍스트로 내보내기",
+    "Edit" : "편집"
 },
 "nplurals=1; plural=0;");

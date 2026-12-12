@@ -45,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "Onnmhairiú go PDF",
     "Export to Markdown" : "Easpórtáil go Markdown",
     "Export to Text" : "Easpórtáil go Téacs",
-    "Export to KityMinder (.km)" : "Easpórtáil go KityMinder (.km)"
+    "Export to KityMinder (.km)" : "Easpórtáil go KityMinder (.km)",
+    "Edit" : "Cuir in eagar"
 },
 "nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);");

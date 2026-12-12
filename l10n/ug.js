@@ -31,6 +31,7 @@ OC.L10N.register(
     "Export to SVG" : "SVG قىلىپ چىقىرىش",
     "Export to PDF" : "PDF قىلىپ چىقىرىش",
     "Export to Markdown" : "Markdown قىلىپ چىقىرىش",
-    "Export to Text" : "تىكىست قىلىپ چىقىرىش"
+    "Export to Text" : "تىكىست قىلىپ چىقىرىش",
+    "Edit" : "تەھرىر"
 },
 "nplurals=2; plural=(n != 1);");

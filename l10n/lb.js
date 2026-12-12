@@ -4,6 +4,7 @@ OC.L10N.register(
     "File not found" : "Datei net fonnt",
     "Save" : "Späicheren",
     "Saving…" : "Späichert …",
-    "Export" : "Exportéieren"
+    "Export" : "Exportéieren",
+    "Edit" : "Beaarbechten"
 },
 "nplurals=2; plural=(n != 1);");

@@ -15,6 +15,7 @@ OC.L10N.register(
     "File not found" : "Archìviu no agatadu",
     "Save" : "Sarva",
     "Saving…" : "Sarvende...",
-    "Export" : "Esporta"
+    "Export" : "Esporta",
+    "Edit" : "Modìfica"
 },
 "nplurals=2; plural=(n != 1);");

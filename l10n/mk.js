@@ -12,6 +12,7 @@ OC.L10N.register(
     "File not found" : "Датотеката не е пронајдена",
     "Save" : "Сними",
     "Saving…" : "Зачувува ...",
-    "Export" : "Извези"
+    "Export" : "Извези",
+    "Edit" : "Уреди"
 },
 "nplurals=2; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : 1;");

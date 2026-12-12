@@ -14,6 +14,7 @@ OC.L10N.register(
     "File not found" : "Không tìm thấy tập tin",
     "Save" : "Lưu",
     "Saving…" : "Đang lưu...",
-    "Export" : "Xuất ra"
+    "Export" : "Xuất ra",
+    "Edit" : "Chỉnh sửa"
 },
 "nplurals=1; plural=0;");
