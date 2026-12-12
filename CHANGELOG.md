@@ -16,6 +16,45 @@ All notable changes to this project will be documented in this file.
 ### Other
 - Drop the Vue dependencies that are unused since the viewer migration [#387](https://github.com/nextcloud/files_mindmap/pull/387)
 - ci: keep stable-0.1 dependencies updated [#391](https://github.com/nextcloud/files_mindmap/pull/391)
+- build(deps): require @nextcloud/viewer 2.0.0-beta.20 [#435](https://github.com/nextcloud/files_mindmap/pull/435), [#471](https://github.com/nextcloud/files_mindmap/pull/471)
+- build(deps): bump @nextcloud/dialogs from 7.6.0 to 8.0.0 [#468](https://github.com/nextcloud/files_mindmap/pull/468)
+- build(deps): bump @nextcloud/files from 4.1.0 to 4.2.0 [#437](https://github.com/nextcloud/files_mindmap/pull/437), [#517](https://github.com/nextcloud/files_mindmap/pull/517)
+- build(deps-dev): bump @nextcloud/eslint-config from 9.0.1 to 9.1.0 [#516](https://github.com/nextcloud/files_mindmap/pull/516)
+- build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0 [#480](https://github.com/nextcloud/files_mindmap/pull/480)
+- build(deps): bump lodash and @microsoft/api-extractor [#478](https://github.com/nextcloud/files_mindmap/pull/478)
+- build(deps): bump tar and opensheetmusicdisplay [#500](https://github.com/nextcloud/files_mindmap/pull/500)
+- build(deps): bump dompurify from 3.4.16 to 3.4.17 [#441](https://github.com/nextcloud/files_mindmap/pull/441)
+- build(deps): bump follow-redirects from 1.16.0 to 1.16.1 [#413](https://github.com/nextcloud/files_mindmap/pull/413)
+- build(deps-dev): bump fast-uri from 3.1.8 to 3.1.9 [#442](https://github.com/nextcloud/files_mindmap/pull/442)
+- fix(deps): fix npm audit [#418](https://github.com/nextcloud/files_mindmap/pull/418), [#470](https://github.com/nextcloud/files_mindmap/pull/470), [#477](https://github.com/nextcloud/files_mindmap/pull/477), [#489](https://github.com/nextcloud/files_mindmap/pull/489), [#494](https://github.com/nextcloud/files_mindmap/pull/494), [#499](https://github.com/nextcloud/files_mindmap/pull/499), [#503](https://github.com/nextcloud/files_mindmap/pull/503), [#508](https://github.com/nextcloud/files_mindmap/pull/508), [#511](https://github.com/nextcloud/files_mindmap/pull/511), [#521](https://github.com/nextcloud/files_mindmap/pull/521)
+- fix(build): restore LF line endings in the Makefile [#454](https://github.com/nextcloud/files_mindmap/pull/454)
+
+## 0.1.7
+
+### Other
+- fix(deps): fix npm audit [#522](https://github.com/nextcloud/files_mindmap/pull/522)
+- build(deps): bump @nextcloud/files from 4.1.1 to 4.2.0 [#519](https://github.com/nextcloud/files_mindmap/pull/519)
+- build(deps-dev): bump @nextcloud/eslint-config from 9.0.1 to 9.1.0 [#520](https://github.com/nextcloud/files_mindmap/pull/520)
+- fix(l10n): Update translations from Transifex, now synced to this branch by the Transifex bot [#524](https://github.com/nextcloud/files_mindmap/pull/524)
+
+## 0.1.6
+
+### Added
+- feat(viewer): export FreeMind and XMind maps as KityMinder (.km) files [#466](https://github.com/nextcloud/files_mindmap/pull/466)
+
+### Fixed
+- fix(viewer): do not start a save while another one is running [#460](https://github.com/nextcloud/files_mindmap/pull/460)
+- fix(viewer): save on Ctrl+S wherever the focus is [#460](https://github.com/nextcloud/files_mindmap/pull/460)
+- fix(viewer): do not open the previous mind map when the file is unknown [#460](https://github.com/nextcloud/files_mindmap/pull/460)
+- fix(backend): tell users their mind map was not saved, and log why [#462](https://github.com/nextcloud/files_mindmap/pull/462)
+- fix(editor): place node text in Firefox where Chrome places it [#464](https://github.com/nextcloud/files_mindmap/pull/464)
+
+### Other
+- fix(deps): fix npm audit [#469](https://github.com/nextcloud/files_mindmap/pull/469), [#476](https://github.com/nextcloud/files_mindmap/pull/476), [#488](https://github.com/nextcloud/files_mindmap/pull/488), [#495](https://github.com/nextcloud/files_mindmap/pull/495), [#498](https://github.com/nextcloud/files_mindmap/pull/498), [#502](https://github.com/nextcloud/files_mindmap/pull/502), [#507](https://github.com/nextcloud/files_mindmap/pull/507), [#510](https://github.com/nextcloud/files_mindmap/pull/510)
+- fix(l10n): update translations from main [#473](https://github.com/nextcloud/files_mindmap/pull/473)
+- build(deps): bump fast-xml-parser from 5.11.2 to 5.12.0 [#481](https://github.com/nextcloud/files_mindmap/pull/481)
+- build(deps): bump lodash and @microsoft/api-extractor [#479](https://github.com/nextcloud/files_mindmap/pull/479)
+- fix(l10n): update translations from main [#512](https://github.com/nextcloud/files_mindmap/pull/512)
 
 ## 0.1.5
 
