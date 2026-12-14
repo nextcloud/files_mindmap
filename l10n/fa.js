@@ -8,10 +8,12 @@ OC.L10N.register(
     "The file is locked." : "فایل قفل شده است",
     "An internal server error occurred." : "خطای داخلی سرور رخ داده است",
     "You cannot write to a folder" : "نمی‌توانید در یک پوشه بنویسید",
+    "The mind map could not be saved. Please reload it and try again." : "نقشه ذهنی ذخیره نشد. لطفاً آن را دوباره بارگیری کنید و دوباره تلاش کنید.",
     "The file you are working on was updated in the meantime. You cannot save your progress as saving would overwrite these changes. Please reload the page." : "فایلی که روی آن کار می‌کنید در این مدت به‌روزرسانی شده است. نمی‌توانید پیشرفت خود را ذخیره کنید زیرا ذخیره‌سازی این تغییرات را بازنویسی می‌کند. لطفاً صفحه را بارگیری مجدد کنید",
     "Could not write to file." : "امکان نوشتن در فایل وجود نداشت",
     "Insufficient permissions" : "مجوزهای ناکافی",
     "File path not supplied" : "مسیر فایل ارائه نشده است",
+    "The mind map could not be saved. Please try again later." : "نقشه ذهنی ذخیره نشد. لطفاً بعداً دوباره تلاش کنید.",
     "Share not found" : "اشتراک‌گذاری یافت نشد",
     "You are not authorized to open this share" : "شما مجاز به باز کردن این اشتراک‌گذاری نیستید",
     "File not found" : "فایل یافت نشد",
@@ -43,6 +45,7 @@ OC.L10N.register(
     "Export to PDF" : "خروجی به PDF",
     "Export to Markdown" : "خروجی به Markdown",
     "Export to Text" : "خروجی به متن",
+    "Export to KityMinder (.km)" : "خروجی به KityMinder (.km)",
     "Edit" : "ویرایش"
 },
 "nplurals=2; plural=(n > 1);");
