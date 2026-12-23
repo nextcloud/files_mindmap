@@ -5,6 +5,15 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 0.1.8
+
+### Other
+- fix(deps): fix npm audit [#528](https://github.com/nextcloud/files_mindmap/pull/528), [#539](https://github.com/nextcloud/files_mindmap/pull/539), [#543](https://github.com/nextcloud/files_mindmap/pull/543)
+- build(deps): bump @nextcloud/files from 4.2.0 to 4.2.1 [#537](https://github.com/nextcloud/files_mindmap/pull/537)
+- build(deps): bump @nextcloud/l10n to 3.5.0, vite to 7.3.8, vitest to 5.1.2 and jsdom to 31.3.0 [#538](https://github.com/nextcloud/files_mindmap/pull/538)
+- build(deps): bump axios from 1.20.0 to 1.23.0 [#542](https://github.com/nextcloud/files_mindmap/pull/542)
+- fix(l10n): update translations from Transifex
+
 ## 0.1.7
 
 ### Other
