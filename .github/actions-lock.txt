@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
 # SPDX-License-Identifier: MIT
 ea52a16c71081514a41df3e15364ef82 ai-policy.yml
-723c8e27a0af5b37fb634ee35e60742e appstore-build-publish.yml
+b94c760c43cf8db9c847a762380de876 appstore-build-publish.yml
 c19a590abea036b5134419d8a045539a lint-eslint.yml
 7f5c338bf6313e616fc490eb0fce6046 node-test.yml
 de2fc85a56fcd839e4889132014516ad npm-audit-fix.yml
