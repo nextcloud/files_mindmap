@@ -6,8 +6,10 @@
     "An internal server error occurred." : "เกิดข้อผิดพลาดภายในเซิร์ฟเวอร์",
     "Insufficient permissions" : "สิทธิ์ไม่เพียงพอ",
     "File path not supplied" : "ไม่ได้ระบุเส้นทางของไฟล์",
+    "Share not found" : "ไม่พบการแชร์",
     "File not found" : "ไม่พบไฟล์",
     "Save" : "บันทึก",
+    "Saving…" : "กำลังบันทึก…",
     "Export" : "ส่งออก",
     "Edit" : "แก้ไข"
 },"pluralForm" :"nplurals=1; plural=0;"
