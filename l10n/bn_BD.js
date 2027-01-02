@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "File not found" : "ফাইল খুঁজে পাওয়া গেল না",
     "Save" : "সংরক্ষণ",
-    "Export" : "রপ্তানি"
+    "Export" : "রপ্তানি",
+    "Edit" : "সম্পাদনা"
 },
 "nplurals=2; plural=(n != 1);");
